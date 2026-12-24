@@ -132,7 +132,7 @@ adays,false,2026-12-24
 adbot,false,2026-12-24
 addas,false,2026-12-24
 addax,false,2026-12-24
-added,false,2026-12-24
+added,true,2026-12-24
 adder,false,2026-12-24
 addin,false,2026-12-24
 addio,false,2026-12-24
@@ -1006,7 +1006,7 @@ barye,false,2026-12-24
 basal,false,2026-12-24
 basan,false,2026-12-24
 basas,false,2026-12-24
-based,false,2026-12-24
+based,true,2026-12-24
 basen,false,2026-12-24
 baser,false,2026-12-24
 bases,false,2026-12-24
@@ -1598,7 +1598,7 @@ bowse,false,2026-12-24
 boxed,false,2026-12-24
 boxen,false,2026-12-24
 boxer,true,2026-12-24
-boxes,false,2026-12-24
+boxes,true,2026-12-24
 boxla,false,2026-12-24
 boxty,false,2026-12-24
 boyar,false,2026-12-24
@@ -2946,7 +2946,7 @@ dazes,false,2026-12-24
 dbags,false,2026-12-24
 deads,false,2026-12-24
 deair,false,2026-12-24
-deals,false,2026-12-24
+deals,true,2026-12-24
 dealt,true,2026-12-24
 deans,false,2026-12-24
 deare,false,2026-12-24
@@ -4146,7 +4146,7 @@ filar,false,2026-12-24
 filch,false,2026-12-24
 filed,false,2026-12-24
 filer,false,2026-12-24
-files,false,2026-12-24
+files,true,2026-12-24
 filet,true,2026-12-24
 filii,false,2026-12-24
 filks,false,2026-12-24
@@ -5607,7 +5607,7 @@ hongi,false,2026-12-24
 hongs,false,2026-12-24
 honks,false,2026-12-24
 honky,false,2026-12-24
-honor,false,2026-12-24
+honor,true,2026-12-24
 hooch,false,2026-12-24
 hoods,false,2026-12-24
 hoody,false,2026-12-24
@@ -5789,7 +5789,7 @@ iddah,false,2026-12-24
 iddat,false,2026-12-24
 iddut,false,2026-12-24
 ideal,true,2026-12-24
-ideas,false,2026-12-24
+ideas,true,2026-12-24
 idees,false,2026-12-24
 ident,false,2026-12-24
 idiom,true,2026-12-24
@@ -6903,7 +6903,7 @@ ligne,false,2026-12-24
 liked,false,2026-12-24
 liken,true,2026-12-24
 liker,false,2026-12-24
-likes,false,2026-12-24
+likes,true,2026-12-24
 likin,false,2026-12-24
 lilac,true,2026-12-24
 lills,false,2026-12-24
@@ -6942,7 +6942,7 @@ lingo,true,2026-12-24
 lings,false,2026-12-24
 lingy,false,2026-12-24
 linin,false,2026-12-24
-links,false,2026-12-24
+links,true,2026-12-24
 linky,false,2026-12-24
 linns,false,2026-12-24
 linny,false,2026-12-24
@@ -7026,7 +7026,7 @@ loggy,false,2026-12-24
 logia,false,2026-12-24
 logic,true,2026-12-24
 logie,false,2026-12-24
-login,false,2026-12-24
+login,true,2026-12-24
 logoi,false,2026-12-24
 logon,false,2026-12-24
 logos,false,2026-12-24
@@ -7580,7 +7580,7 @@ mensh,false,2026-12-24
 menta,false,2026-12-24
 mento,false,2026-12-24
 ments,false,2026-12-24
-menus,false,2026-12-24
+menus,true,2026-12-24
 meous,false,2026-12-24
 meows,false,2026-12-24
 merch,false,2026-12-24
@@ -9030,7 +9030,7 @@ paeon,false,2026-12-24
 pagan,false,2026-12-24
 paged,false,2026-12-24
 pager,true,2026-12-24
-pages,false,2026-12-24
+pages,true,2026-12-24
 pagle,false,2026-12-24
 pagne,false,2026-12-24
 pagod,false,2026-12-24
@@ -9334,7 +9334,7 @@ peres,false,2026-12-24
 perfs,false,2026-12-24
 peril,true,2026-12-24
 peris,false,2026-12-24
-perks,false,2026-12-24
+perks,true,2026-12-24
 perky,true,2026-12-24
 perle,false,2026-12-24
 perls,false,2026-12-24
@@ -10718,7 +10718,7 @@ rinds,false,2026-12-24
 rindy,false,2026-12-24
 rines,false,2026-12-24
 ringe,false,2026-12-24
-rings,false,2026-12-24
+rings,true,2026-12-24
 ringy,false,2026-12-24
 rinks,false,2026-12-24
 rinse,true,2026-12-24
@@ -10806,7 +10806,7 @@ rokey,false,2026-12-24
 rokos,false,2026-12-24
 rolag,false,2026-12-24
 roleo,false,2026-12-24
-roles,false,2026-12-24
+roles,true,2026-12-24
 rolfs,false,2026-12-24
 rolls,false,2026-12-24
 rolly,false,2026-12-24
@@ -11493,7 +11493,7 @@ shape,true,2026-12-24
 shaps,false,2026-12-24
 shard,true,2026-12-24
 share,true,2026-12-24
-shark,false,2026-12-24
+shark,true,2026-12-24
 sharn,false,2026-12-24
 sharp,true,2026-12-24
 shart,false,2026-12-24
@@ -12379,7 +12379,7 @@ stend,false,2026-12-24
 steno,false,2026-12-24
 stens,false,2026-12-24
 stent,true,2026-12-24
-steps,false,2026-12-24
+steps,true,2026-12-24
 stept,false,2026-12-24
 stere,false,2026-12-24
 stern,true,2026-12-24
@@ -12742,7 +12742,7 @@ tajes,false,2026-12-24
 takas,false,2026-12-24
 taken,true,2026-12-24
 taker,false,2026-12-24
-takes,false,2026-12-24
+takes,true,2026-12-24
 takhi,false,2026-12-24
 takht,false,2026-12-24
 takin,false,2026-12-24
@@ -12971,7 +12971,7 @@ terry,false,2026-12-24
 terse,true,2026-12-24
 terts,false,2026-12-24
 terza,false,2026-12-24
-tesla,false,2026-12-24
+tesla,true,2026-12-24
 testa,false,2026-12-24
 teste,false,2026-12-24
 tests,false,2026-12-24
@@ -13562,7 +13562,7 @@ tyned,false,2026-12-24
 tynes,false,2026-12-24
 typal,false,2026-12-24
 typed,false,2026-12-24
-types,false,2026-12-24
+types,true,2026-12-24
 typey,false,2026-12-24
 typic,false,2026-12-24
 typos,false,2026-12-24
@@ -14447,7 +14447,7 @@ wootz,false,2026-12-24
 woozy,true,2026-12-24
 words,true,2026-12-24
 wordy,true,2026-12-24
-works,false,2026-12-24
+works,true,2026-12-24
 worky,false,2026-12-24
 world,true,2026-12-24
 worms,false,2026-12-24
@@ -14594,7 +14594,7 @@ yealm,false,2026-12-24
 yeans,false,2026-12-24
 yeard,false,2026-12-24
 yearn,true,2026-12-24
-years,false,2026-12-24
+years,true,2026-12-24
 yeast,true,2026-12-24
 yecch,false,2026-12-24
 yechs,false,2026-12-24
