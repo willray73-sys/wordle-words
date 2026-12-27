@@ -46,7 +46,7 @@ ablet,false,2026-12-27
 ablow,false,2026-12-27
 abmho,false,2026-12-27
 abnet,false,2026-12-27
-abode,false,2026-12-27
+abode,true,2026-12-27
 abohm,false,2026-12-27
 aboil,false,2026-12-27
 aboma,false,2026-12-27
@@ -4304,7 +4304,7 @@ flung,true,2026-12-27
 flunk,true,2026-12-27
 fluor,false,2026-12-27
 flurr,false,2026-12-27
-flush,false,2026-12-27
+flush,true,2026-12-27
 flute,true,2026-12-27
 fluty,false,2026-12-27
 fluyt,false,2026-12-27
@@ -5412,7 +5412,7 @@ hebes,false,2026-12-27
 hecht,false,2026-12-27
 hecks,false,2026-12-27
 heder,false,2026-12-27
-hedge,false,2026-12-27
+hedge,true,2026-12-27
 hedgy,false,2026-12-27
 heeds,false,2026-12-27
 heedy,false,2026-12-27
@@ -8386,7 +8386,7 @@ nexal,false,2026-12-27
 nexin,false,2026-12-27
 nexts,false,2026-12-27
 nexum,false,2026-12-27
-nexus,false,2026-12-27
+nexus,true,2026-12-27
 ngaio,false,2026-12-27
 ngaka,false,2026-12-27
 ngana,false,2026-12-27
@@ -12474,7 +12474,7 @@ stroy,false,2026-12-27
 strum,false,2026-12-27
 strut,true,2026-12-27
 stubs,false,2026-12-27
-stuck,false,2026-12-27
+stuck,true,2026-12-27
 stucs,false,2026-12-27
 stude,false,2026-12-27
 studs,false,2026-12-27
@@ -12630,7 +12630,7 @@ swept,false,2026-12-27
 swerf,false,2026-12-27
 sweys,false,2026-12-27
 swies,false,2026-12-27
-swift,false,2026-12-27
+swift,true,2026-12-27
 swigs,false,2026-12-27
 swile,false,2026-12-27
 swill,true,2026-12-27
