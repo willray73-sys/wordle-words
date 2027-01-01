@@ -132,7 +132,7 @@ adays,false,2027-01-01
 adbot,false,2027-01-01
 addas,false,2027-01-01
 addax,false,2027-01-01
-added,false,2027-01-01
+added,true,2027-01-01
 adder,false,2027-01-01
 addin,false,2027-01-01
 addio,false,2027-01-01
@@ -1006,7 +1006,7 @@ barye,false,2027-01-01
 basal,false,2027-01-01
 basan,false,2027-01-01
 basas,false,2027-01-01
-based,false,2027-01-01
+based,true,2027-01-01
 basen,false,2027-01-01
 baser,false,2027-01-01
 bases,false,2027-01-01
@@ -1598,7 +1598,7 @@ bowse,false,2027-01-01
 boxed,false,2027-01-01
 boxen,false,2027-01-01
 boxer,true,2027-01-01
-boxes,false,2027-01-01
+boxes,true,2027-01-01
 boxla,false,2027-01-01
 boxty,false,2027-01-01
 boyar,false,2027-01-01
@@ -2946,7 +2946,7 @@ dazes,false,2027-01-01
 dbags,false,2027-01-01
 deads,false,2027-01-01
 deair,false,2027-01-01
-deals,false,2027-01-01
+deals,true,2027-01-01
 dealt,true,2027-01-01
 deans,false,2027-01-01
 deare,false,2027-01-01
@@ -5607,7 +5607,7 @@ hongi,false,2027-01-01
 hongs,false,2027-01-01
 honks,false,2027-01-01
 honky,false,2027-01-01
-honor,false,2027-01-01
+honor,true,2027-01-01
 hooch,false,2027-01-01
 hoods,false,2027-01-01
 hoody,false,2027-01-01
@@ -6903,7 +6903,7 @@ ligne,false,2027-01-01
 liked,false,2027-01-01
 liken,true,2027-01-01
 liker,false,2027-01-01
-likes,false,2027-01-01
+likes,true,2027-01-01
 likin,false,2027-01-01
 lilac,true,2027-01-01
 lills,false,2027-01-01
@@ -6942,7 +6942,7 @@ lingo,true,2027-01-01
 lings,false,2027-01-01
 lingy,false,2027-01-01
 linin,false,2027-01-01
-links,false,2027-01-01
+links,true,2027-01-01
 linky,false,2027-01-01
 linns,false,2027-01-01
 linny,false,2027-01-01
@@ -6950,7 +6950,7 @@ linos,false,2027-01-01
 lints,false,2027-01-01
 linty,false,2027-01-01
 linum,false,2027-01-01
-linux,false,2027-01-01
+linux,true,2027-01-01
 lions,false,2027-01-01
 lipas,false,2027-01-01
 lipes,false,2027-01-01
@@ -7026,7 +7026,7 @@ loggy,false,2027-01-01
 logia,false,2027-01-01
 logic,true,2027-01-01
 logie,false,2027-01-01
-login,false,2027-01-01
+login,true,2027-01-01
 logoi,false,2027-01-01
 logon,false,2027-01-01
 logos,false,2027-01-01
@@ -7302,7 +7302,7 @@ makan,false,2027-01-01
 makar,false,2027-01-01
 makee,false,2027-01-01
 maker,true,2027-01-01
-makes,false,2027-01-01
+makes,true,2027-01-01
 makie,false,2027-01-01
 makis,false,2027-01-01
 makos,false,2027-01-01
@@ -7580,7 +7580,7 @@ mensh,false,2027-01-01
 menta,false,2027-01-01
 mento,false,2027-01-01
 ments,false,2027-01-01
-menus,false,2027-01-01
+menus,true,2027-01-01
 meous,false,2027-01-01
 meows,false,2027-01-01
 merch,false,2027-01-01
@@ -9030,7 +9030,7 @@ paeon,false,2027-01-01
 pagan,false,2027-01-01
 paged,false,2027-01-01
 pager,true,2027-01-01
-pages,false,2027-01-01
+pages,true,2027-01-01
 pagle,false,2027-01-01
 pagne,false,2027-01-01
 pagod,false,2027-01-01
@@ -9334,7 +9334,7 @@ peres,false,2027-01-01
 perfs,false,2027-01-01
 peril,true,2027-01-01
 peris,false,2027-01-01
-perks,false,2027-01-01
+perks,true,2027-01-01
 perky,true,2027-01-01
 perle,false,2027-01-01
 perls,false,2027-01-01
@@ -10718,7 +10718,7 @@ rinds,false,2027-01-01
 rindy,false,2027-01-01
 rines,false,2027-01-01
 ringe,false,2027-01-01
-rings,false,2027-01-01
+rings,true,2027-01-01
 ringy,false,2027-01-01
 rinks,false,2027-01-01
 rinse,true,2027-01-01
@@ -10806,7 +10806,7 @@ rokey,false,2027-01-01
 rokos,false,2027-01-01
 rolag,false,2027-01-01
 roleo,false,2027-01-01
-roles,false,2027-01-01
+roles,true,2027-01-01
 rolfs,false,2027-01-01
 rolls,false,2027-01-01
 rolly,false,2027-01-01
@@ -11493,7 +11493,7 @@ shape,true,2027-01-01
 shaps,false,2027-01-01
 shard,true,2027-01-01
 share,true,2027-01-01
-shark,false,2027-01-01
+shark,true,2027-01-01
 sharn,false,2027-01-01
 sharp,true,2027-01-01
 shart,false,2027-01-01
@@ -12379,7 +12379,7 @@ stend,false,2027-01-01
 steno,false,2027-01-01
 stens,false,2027-01-01
 stent,true,2027-01-01
-steps,false,2027-01-01
+steps,true,2027-01-01
 stept,false,2027-01-01
 stere,false,2027-01-01
 stern,true,2027-01-01
@@ -12742,7 +12742,7 @@ tajes,false,2027-01-01
 takas,false,2027-01-01
 taken,true,2027-01-01
 taker,false,2027-01-01
-takes,false,2027-01-01
+takes,true,2027-01-01
 takhi,false,2027-01-01
 takht,false,2027-01-01
 takin,false,2027-01-01
@@ -13562,7 +13562,7 @@ tyned,false,2027-01-01
 tynes,false,2027-01-01
 typal,false,2027-01-01
 typed,false,2027-01-01
-types,false,2027-01-01
+types,true,2027-01-01
 typey,false,2027-01-01
 typic,false,2027-01-01
 typos,false,2027-01-01
@@ -14447,7 +14447,7 @@ wootz,false,2027-01-01
 woozy,true,2027-01-01
 words,true,2027-01-01
 wordy,true,2027-01-01
-works,false,2027-01-01
+works,true,2027-01-01
 worky,false,2027-01-01
 world,true,2027-01-01
 worms,false,2027-01-01
@@ -14594,7 +14594,7 @@ yealm,false,2027-01-01
 yeans,false,2027-01-01
 yeard,false,2027-01-01
 yearn,true,2027-01-01
-years,false,2027-01-01
+years,true,2027-01-01
 yeast,true,2027-01-01
 yecch,false,2027-01-01
 yechs,false,2027-01-01
